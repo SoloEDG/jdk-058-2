@@ -102,3 +102,9 @@ dd { margin:0; color:var(--bright); font:16px var(--mono) }
  .fog-label { right:7px }
 }
 @media (prefers-reduced-motion: reduce) { button { transition:none } }
+
+/* 工位切换入口 */
+.nav-beacon { display:inline-flex; align-items:center; gap:7px; min-height:40px; padding:0 14px; font-size:13px; color:#c5fae9; background:#193b40; border:1px solid #609991; border-radius:4px; cursor:pointer; }
+.nav-beacon:hover { background:#27525a; }
+.nav-beacon span { font:10px var(--mono); letter-spacing:.12em; color:#0a151c; background:var(--bright); border-radius:999px; padding:2px 7px; }
+@media(max-width:560px){ .nav-beacon { padding:0 10px; font-size:12px; } .nav-beacon span { display:none; } }
